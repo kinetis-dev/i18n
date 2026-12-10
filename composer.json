@@ -10,7 +10,7 @@
     ],
     "require": {
         "php": ">=8.4 <8.6",
-        "kinetis/framework": "dev-main",
+        "kinetis/framework": "^1.37.0",
         "ext-intl": "*",
         "psr/http-message": "^2.0",
         "psr/http-server-middleware": "^1.0.2",
@@ -38,12 +38,6 @@
             "discovery": "Kinetis\\I18n\\MessageCatalogues"
         }
     },
-    "repositories": [
-        {
-            "type": "path",
-            "url": "../framework"
-        }
-    ],
     "config": {
         "sort-packages": true,
         "allow-plugins": {
